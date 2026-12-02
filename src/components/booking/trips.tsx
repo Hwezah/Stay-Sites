@@ -21,7 +21,7 @@ export function Trips() {
     <main>
       <Container className="pt-[clamp(28px,5vw,48px)] pb-24">
         <div data-m-center>
-          <h1 className="font-display text-[clamp(27px,5vw,52px)] tracking-[-.02em] font-medium">Your trips</h1>
+          <h1 className="font-display text-[clamp(27px,5vw,52px)] tracking-[-.02em] font-medium">Your Trips</h1>
         </div>
 
         <div className="mt-7 flex flex-wrap items-start gap-[clamp(24px,3.5vw,44px)]">
@@ -36,7 +36,7 @@ export function Trips() {
                   href="/stays"
                   className="mt-5 inline-flex h-[42px] items-center rounded-[11px] bg-brand px-5 text-sm font-medium text-stone-50 hover:bg-brand-hover hover:text-stone-50"
                 >
-                  Browse stays
+                  Browse Stays
                 </Link>
               </div>
             )}
@@ -120,7 +120,7 @@ export function Trips() {
               className="mt-4 flex h-11 w-full items-center justify-center gap-2 rounded-md bg-stone-900 text-[13.5px] text-stone-50 hover:bg-stone-800 hover:text-stone-50"
             >
               <WhatsAppIcon />
-              Message on WhatsApp
+              Message On WhatsApp
             </a>
             <p className="mt-3 text-xs leading-[1.5] text-stone-400">
               Trips are saved in this browser for now.

@@ -47,7 +47,7 @@ export function BookingCard({ apartmentId }: { apartmentId: ApartmentId }) {
 
   return (
     <div className="min-w-0 border border-stone-200 bg-white p-[clamp(18px,3.4vw,32px)] lg:sticky lg:top-[104px]">
-      <h2 className="font-display text-center text-[clamp(26px,3vw,34px)] font-medium">Booking inquiry</h2>
+      <h2 className="font-display text-center text-[clamp(26px,3vw,34px)] font-medium">Booking Inquiry</h2>
       <p className="mt-1.5 text-center text-[13.5px] text-stone-500">Pick your dates — you won&apos;t be charged yet.</p>
 
       <button type="button" data-keep-open onClick={() => togglePanel("cal-detail")} className="mt-6 grid w-full grid-cols-2 gap-5 text-left">
@@ -101,7 +101,7 @@ export function BookingCard({ apartmentId }: { apartmentId: ApartmentId }) {
         onClick={reserve}
         className="mt-5 h-[52px] w-full bg-brand text-[15px] font-medium text-stone-50 hover:bg-brand-hover"
       >
-        Book a Stay
+        Book A Stay
       </button>
       <button
         type="button"
@@ -109,7 +109,7 @@ export function BookingCard({ apartmentId }: { apartmentId: ApartmentId }) {
         className="mt-2.5 flex h-11 w-full items-center justify-center gap-2 text-sm font-medium text-brand hover:text-brand-hover"
       >
         <WhatsAppIcon />
-        Or book on WhatsApp
+        Or Book On WhatsApp
       </button>
     </div>
   );

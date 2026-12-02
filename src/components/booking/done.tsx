@@ -18,7 +18,7 @@ export function BookingDone() {
   if (!order) {
     return (
       <main data-m-center className="mx-auto w-full max-w-[720px] px-[clamp(16px,4vw,24px)] pt-[clamp(40px,7vw,72px)] pb-[120px]">
-        <h1 className="font-display text-[clamp(29px,5.6vw,44px)] tracking-[-.02em] font-medium">No confirmed booking yet</h1>
+        <h1 className="font-display text-[clamp(29px,5.6vw,44px)] tracking-[-.02em] font-medium">No Confirmed Booking Yet</h1>
         <p className="mt-3 text-base text-stone-600">
           Bookings paid by Mobile Money or bank transfer show here once {SITE.host.firstName} confirms them. <Link href="/trips">See your trips</Link>
         </p>
@@ -36,7 +36,7 @@ export function BookingDone() {
         </svg>
       </div>
       <h1 className="font-display mt-[22px] text-[clamp(29px,5.6vw,44px)] tracking-[-.02em] font-medium">
-        You&apos;re booked, {order.name.split(" ")[0]}.
+        You&apos;re Booked, {order.name.split(" ")[0]}.
       </h1>
       <p className="mt-3 text-[16.5px] leading-[1.6] text-stone-600">
         Confirmation {order.ref} is on its way to {order.email || "your email"}. {SITE.host.firstName} will message you with check-in
@@ -69,15 +69,15 @@ export function BookingDone() {
           href="/stays"
           className="inline-flex h-11 items-center rounded-[11px] bg-brand px-5 text-[14.5px] font-medium text-stone-50 hover:bg-brand-hover hover:text-stone-50"
         >
-          <span className="sm:hidden">More stays</span>
-          <span className="hidden sm:inline">Browse more stays</span>
+          <span className="sm:hidden">More Stays</span>
+          <span className="hidden sm:inline">Browse More Stays</span>
         </Link>
         <button
           type="button"
           onClick={() => downloadIcs(order)}
           className="h-11 rounded-[11px] border border-stone-200 bg-white px-5 text-[14.5px] font-medium hover:bg-stone-100"
         >
-          Add to calendar
+          Add To Calendar
         </button>
       </div>
     </main>

@@ -24,7 +24,7 @@ export function downloadIcs(order: Order) {
   const url = URL.createObjectURL(new Blob([body], { type: "text/calendar" }));
   const a = document.createElement("a");
   a.href = url;
-  a.download = `selah-${order.ref}.ics`;
+  a.download = `ivyrose-${order.ref}.ics`;
   a.click();
   URL.revokeObjectURL(url);
 }

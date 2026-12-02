@@ -89,7 +89,7 @@ export function ContactForm() {
           data-m-btn
           className="group inline-flex h-14 items-center gap-3 bg-brand px-8 text-[14px] font-semibold uppercase tracking-[.14em] text-stone-50 transition-colors hover:bg-brand-hover"
         >
-          Send message
+          Send Message
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="transition-transform group-hover:translate-x-1" aria-hidden="true">
             <path d="M5 12h14" />
             <path d="m13 6 6 6-6 6" />

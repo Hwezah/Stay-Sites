@@ -18,13 +18,13 @@ export default function AboutPage() {
       <Container className="pt-[clamp(28px,5vw,48px)] pb-24">
         <div className="flex flex-wrap items-center gap-[clamp(28px,4vw,56px)]">
           <div data-reveal data-m-center className="min-w-0 flex-[1.15_1_320px]">
-            <Eyebrow>Our story, from the host</Eyebrow>
+            <Eyebrow>Our Story, From The Host</Eyebrow>
             <h1 className="font-display mt-3 text-[clamp(28px,5.4vw,58px)] tracking-[-.02em] font-medium">About {SITE.name}</h1>
             <p className="mt-[18px] max-w-[56ch] text-[16.5px] leading-[1.7] text-stone-700">
               “{SITE.host.quote}” — {SITE.host.name}, {SITE.host.role}
             </p>
             <p className="mt-3.5 max-w-[56ch] text-[16.5px] leading-[1.7] text-stone-700">
-              {SITE.name} offers thoughtfully furnished apartments in {SITE_PLACE} — {SITE.tagline.charAt(0).toLowerCase() + SITE.tagline.slice(1)}
+              {SITE.wordmark} offers elegantly furnished luxury apartments on {SITE_PLACE} — refined, private and minutes from the heart of the city.
             </p>
             <p className="mt-5 text-[15px] text-stone-600">
               Write to {SITE.host.firstName} directly:{" "}
@@ -52,7 +52,7 @@ export default function AboutPage() {
 
         <div className="mt-[clamp(36px,6vw,56px)] flex flex-wrap items-start gap-[clamp(24px,4vw,48px)]">
           <h2 className="font-display min-w-0 flex-[1_1_260px] text-center md:sticky md:top-[92px] text-[clamp(26px,4.6vw,36px)] tracking-[-.015em] sm:text-left font-medium">
-            Our vision
+            Our Vision
           </h2>
           <div className="grid min-w-0 flex-[1.4_1_340px]">
             {TIMELINE.map((t) => (
@@ -69,7 +69,7 @@ export default function AboutPage() {
 
         <div className="mt-16 flex flex-wrap items-center justify-between gap-[clamp(20px,4vw,32px)] rounded-[8px] bg-brand p-[clamp(22px,5vw,48px)] text-stone-50">
           <div className="min-w-0 flex-[1_1_280px]">
-            <h2 className="font-display text-[clamp(26px,5.4vw,34px)] font-medium">Planning a longer stay?</h2>
+            <h2 className="font-display text-[clamp(26px,5.4vw,34px)] font-medium">Planning A Longer Stay?</h2>
             <p className="mt-2.5 max-w-[52ch] text-[15px] leading-[1.6] text-stone-300">
               Talk to us about extended stays, group bookings, or adding laundry, cleaning and car wash to your visit.
             </p>
@@ -78,7 +78,7 @@ export default function AboutPage() {
             href="/contact"
             className="flex min-h-12 flex-[1_1_240px] items-center justify-center rounded-md bg-stone-50 px-6 text-[14.5px] font-semibold text-stone-900 hover:bg-stone-200 hover:text-stone-900"
           >
-            Talk to {SITE.host.firstName}
+            Talk To {SITE.host.firstName}
           </Link>
         </div>
       </Container>

@@ -4,26 +4,26 @@
  */
 export const SITE = {
   // Identity
-  name: "Airbnb Demo",
+  name: "Ivyrose Luxury Apartments",
   // Shown in the header and footer. Usually the same as `name`.
-  wordmark: "Airbnb Demo",
-  // Square line icon, drawn in the brand colour. Rendered white over photos.
+  wordmark: "Ivyrose",
+  // The house-key mark (wide), drawn in the brand gold. Rendered white over photos.
   logo: "/brand/logo.svg",
-  tagline: "Quiet, beautifully kept apartments — close to the city, far from the noise.",
+  tagline: "Luxury apartments on Kololo Drive Hill — refined, private and minutes from the heart of Kampala.",
 
   // Home page hero: one short line, it's set very large.
   hero: {
-    headline: "Rest easy. Stay a while.",
+    headline: "Live Beautifully On The Hill.",
   },
 
   // Location
   location: {
-    area: "Location",
+    area: "Kololo Drive Hill",
     // Optional; leave empty to show the area alone.
-    city: "",
+    city: "Kampala",
     country: "Uganda",
     // How long from the nearest centre, in plain words.
-    travel: "20 minutes from the city centre",
+    travel: "Minutes from Kampala city centre",
   },
 
   // Contact. All phone numbers are tap-to-call; WhatsApp goes to `whatsapp` only.
@@ -43,7 +43,7 @@ export const SITE = {
     email: "info@example.com",
     photo: "",
     quote:
-      "We built this place for travellers who want a quiet, comfortable base — somewhere that feels looked after from the moment you arrive.",
+      "We created Ivyrose for guests who expect more from a stay — elegant spaces, quiet comfort and genuine care from the moment you arrive on the hill.",
   },
 
   // House details shown on every apartment page under "Good to know".
@@ -74,7 +74,7 @@ export const SITE = {
       { network: "MTN", number: "+25600000000", tel: "+25600000000" },
     ],
     momoName: "Admin",
-    bank: { name: "To confirm", accountName: "Airbnb Demo", accountNumber: "To confirm", branch: "To confirm" },
+    bank: { name: "To confirm", accountName: "Ivyrose Luxury Apartments", accountNumber: "To confirm", branch: "To confirm" },
   },
 
   // Social links (leave a value empty to hide it).
@@ -86,20 +86,22 @@ export const SITE = {
 
   // Brand colours. `brand` is the main accent (buttons, links, highlights).
   theme: {
-    brand: "#0A1428",
-    brandHover: "#16233F",
-    brandTint: "#E6E9F0",
-    brandSoft: "#BCC4D6",
-    page: "#F4F4F1",
+    // Deep ivy green from the logo.
+    brand: "#142725",
+    brandHover: "#1F3A37",
+    brandTint: "#E4ECEA",
+    brandSoft: "#B5C7C3",
+    // Warm off-white with a touch of the logo's dusty rose (#C6B0AD).
+    page: "#F7F3F1",
     // Second, sparing accent: eyebrows, stars, active underlines and small rules.
-    accent: "#B08D57",
+    accent: "#B38F4B",
   },
 
   // Search engines and link previews
   seo: {
-    title: "Airbnb Demo · Serviced apartments",
+    title: "Ivyrose Luxury Apartments · Kololo Drive Hill, Kampala",
     description:
-      "Quiet, fully furnished one-bed apartments with self check-in, fast Wi-Fi and a host on call — 20 minutes from the city centre.",
+      "Fully furnished luxury apartments on Kololo Drive Hill, Kampala, with self check-in, fast Wi-Fi and a host on call.",
     ogImage: "https://images.pexels.com/photos/6580396/pexels-photo-6580396.jpeg?auto=compress&cs=tinysrgb&w=1600",
   },
 } as const;

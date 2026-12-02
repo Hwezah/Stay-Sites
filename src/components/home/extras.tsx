@@ -49,9 +49,9 @@ export function NeighbourhoodTeaser() {
       <Container className="py-[clamp(56px,9vw,112px)]">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div data-m-center className="min-w-0 mportrait:w-full">
-            <Eyebrow>The neighbourhood</Eyebrow>
+            <Eyebrow>The Neighbourhood</Eyebrow>
             <h2 className="font-display mt-3 max-w-[16ch] text-[clamp(34px,5vw,56px)] font-medium leading-[1.05]">
-              Step outside into {SITE.location.area}.
+              Step Outside Into {SITE.location.area}.
             </h2>
           </div>
           <Link
@@ -89,8 +89,8 @@ export function ClosingCta() {
       <Image src="https://images.pexels.com/photos/6143348/pexels-photo-6143348.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" fill sizes="100vw" className="-z-10 object-cover" />
       <div className="absolute inset-0 -z-10 bg-brand/70" />
       <Container className="py-[clamp(80px,12vw,160px)] text-center">
-        <Eyebrow className="justify-center before:hidden">Your stay</Eyebrow>
-        <h2 className="font-display mx-auto mt-4 max-w-[14ch] text-[clamp(40px,7vw,88px)] font-medium leading-[1]">Ready when you are.</h2>
+        <Eyebrow className="justify-center before:hidden">Your Stay</Eyebrow>
+        <h2 className="font-display mx-auto mt-4 max-w-[14ch] text-[clamp(40px,7vw,88px)] font-medium leading-[1]">Ready When You Are.</h2>
         <p className="mx-auto mt-5 max-w-[44ch] text-[16px] leading-[1.7] text-stone-50/80">
           Pick your dates, choose your apartment and you&apos;re set. No account needed.
         </p>
@@ -99,7 +99,7 @@ export function ClosingCta() {
           data-m-btn
           className="mt-9 inline-flex h-14 items-center justify-center bg-stone-50 px-10 text-[13px] font-semibold uppercase tracking-[.16em] text-brand transition-colors hover:bg-brand-tint hover:text-brand"
         >
-          Check availability
+          Check Availability
         </Link>
       </Container>
     </section>

@@ -22,9 +22,9 @@ export default function HomePage() {
       <section data-reveal id="experience" className="bg-brand text-stone-50">
         <Container className="py-[clamp(56px,9vw,112px)]">
           <div data-m-center>
-            <Eyebrow>Included in every stay</Eyebrow>
+            <Eyebrow>Included In Every Stay</Eyebrow>
             <h2 className="font-display mt-3 max-w-[18ch] text-[clamp(34px,5.6vw,64px)] font-medium leading-[1.05]">
-              Everything you need, nothing you don&apos;t.
+              Everything You Need, Nothing You Don&apos;t.
             </h2>
           </div>
           <div className="mt-[clamp(36px,5vw,64px)] grid grid-cols-[repeat(auto-fit,minmax(min(100%,240px),1fr))] gap-x-8 gap-y-10">
@@ -60,7 +60,7 @@ export default function HomePage() {
           <div className="flex flex-wrap items-start gap-[clamp(24px,4vw,48px)]">
             <div data-m-center className="min-w-0 flex-[1_1_260px] md:sticky md:top-[92px]">
               <Eyebrow>Questions</Eyebrow>
-              <h2 className="font-display mt-3 text-[clamp(34px,5vw,56px)] font-medium leading-[1.05]">Good to know</h2>
+              <h2 className="font-display mt-3 text-[clamp(34px,5vw,56px)] font-medium leading-[1.05]">Good To Know</h2>
               <p className="mt-3 text-[15px] leading-[1.6] text-stone-600">
                 Still deciding? Call <Phones />, WhatsApp{" "}
                 <a href={whatsappUrl([])} target="_blank" rel="noopener" className="whitespace-nowrap font-medium text-brand hover:text-brand-hover">

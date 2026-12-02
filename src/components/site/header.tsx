@@ -74,9 +74,9 @@ export function SiteHeader() {
           <Image
             src={SITE.logo}
             alt=""
-            width={26}
-            height={26}
-            className="size-[30px] object-contain group-data-[over=true]/hdr:brightness-0 group-data-[over=true]/hdr:invert mportrait:size-[24px]"
+            width={100}
+            height={30}
+            className="h-[26px] w-auto object-contain group-data-[over=true]/hdr:brightness-0 group-data-[over=true]/hdr:invert mportrait:h-[20px]"
             priority
           />
           <span className="font-display whitespace-nowrap text-[clamp(20px,2.4vw,28px)] tracking-[-.01em] font-medium mportrait:text-[clamp(17px,4.6vw,20px)]">
@@ -115,7 +115,7 @@ export function SiteHeader() {
             href="/stays"
             className="hidden h-[42px] flex-none items-center whitespace-nowrap rounded-[4px] bg-brand px-[clamp(12px,3vw,22px)] text-[12px] font-semibold uppercase tracking-[.14em] text-stone-50 hover:bg-brand-hover hover:text-stone-50 group-data-[over=true]/hdr:bg-stone-50 group-data-[over=true]/hdr:text-brand group-data-[over=true]/hdr:hover:bg-brand-tint md:inline-flex"
           >
-            Book a stay
+            Book A Stay
           </Link>
           <Drawer />
         </div>
@@ -188,7 +188,7 @@ function AccountMenu() {
                 <Image src="https://images.pexels.com/photos/6143348/pexels-photo-6143348.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" fill sizes="400px" className="object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-b from-stone-900/60 via-stone-900/10 to-stone-900/25" />
                 <div className="absolute top-3 right-3.5 flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[.14em] text-stone-50/90">
-                  <Image src={SITE.logo} alt="" width={16} height={16} className="size-4 object-contain brightness-0 invert" />
+                  <Image src={SITE.logo} alt="" width={53} height={16} className="h-3.5 w-auto object-contain brightness-0 invert" />
                   Guest
                 </div>
               </div>
@@ -207,7 +207,7 @@ function AccountMenu() {
                   onClick={closePanels}
                   className="mx-3 mt-4 block rounded-md border border-brand-soft bg-brand-tint px-3.5 py-3 hover:border-brand"
                 >
-                  <div className="text-[11px] font-semibold uppercase tracking-[.14em] text-brand">Your next stay</div>
+                  <div className="text-[11px] font-semibold uppercase tracking-[.14em] text-brand">Your Next Stay</div>
                   <div className="mt-1 text-[14px] font-medium text-stone-900">{nextStay.apartment}</div>
                   <div className="mt-0.5 text-[12.5px] text-stone-600">
                     {datesLabel(nextStay.checkIn, nextStay.checkOut)} · {guestsLabel(nextStay.guests)}
@@ -219,7 +219,7 @@ function AccountMenu() {
                   onClick={closePanels}
                   className="mx-3 mt-4 block rounded-md border border-brand-soft bg-brand-tint px-3.5 py-3 hover:border-brand"
                 >
-                  <div className="text-[11px] font-semibold uppercase tracking-[.14em] text-brand">Plan your stay</div>
+                  <div className="text-[11px] font-semibold uppercase tracking-[.14em] text-brand">Plan Your Stay</div>
                   <div className="mt-1 text-[13.5px] leading-[1.45] text-stone-700">
                     No upcoming stays yet. Pick your dates and we&apos;ll hold an apartment for you.
                   </div>
@@ -273,7 +273,7 @@ function AccountMenu() {
                     <path d="M10 17l-5-5 5-5" />
                     <path d="M5 12h11" />
                   </svg>
-                  Sign out
+                  Sign Out
                 </button>
               </div>
             </>
@@ -291,7 +291,7 @@ function AccountMenu() {
                 className="flex w-full items-center gap-2.5 px-4 py-3 text-left text-[13.5px] text-stone-900 hover:bg-stone-50 hover:text-stone-900"
               >
                 <TripsIcon />
-                Your trips
+                Your Trips
               </Link>
             </>
           )}
@@ -386,7 +386,7 @@ function CartMenu() {
                 onClick={checkout}
                 className="h-10 rounded-[10px] bg-brand text-[13.5px] font-medium text-stone-50 hover:bg-brand-hover"
               >
-                Go to checkout
+                Go To Checkout
               </button>
             </div>
           ) : (
@@ -466,7 +466,7 @@ function Drawer() {
             {/* Top row: logo at the left, close button at the right. The mark is rendered white on the photo. */}
             <div className="absolute inset-x-0 top-0 z-10 flex items-center justify-between gap-3 px-[clamp(16px,4vw,28px)] pt-[clamp(14px,3vw,24px)]">
               <Link href="/" onClick={closePanels} className="flex min-w-0 items-center gap-2.5 text-stone-50 hover:text-stone-50">
-                <Image src={SITE.logo} alt="" width={28} height={28} className="size-7 flex-none object-contain brightness-0 invert" />
+                <Image src={SITE.logo} alt="" width={80} height={24} className="h-6 w-auto flex-none object-contain brightness-0 invert" />
                 <span className="font-display truncate text-[22px] font-medium">{SITE.wordmark}</span>
               </Link>
               <button

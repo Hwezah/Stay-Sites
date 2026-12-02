@@ -31,9 +31,9 @@ export function HomeTop() {
         <Container className="pt-[clamp(44px,7vw,72px)]">
           <div data-m-center className="flex flex-wrap items-end justify-between gap-6">
             <div className="min-w-0">
-              <Eyebrow>Stay with us</Eyebrow>
+              <Eyebrow>Stay With Us</Eyebrow>
               <h2 className="font-display mt-2.5 text-[clamp(27px,5.2vw,40px)] tracking-[-.015em] text-balance font-medium">
-                Our spaces
+                Our Spaces
               </h2>
             </div>
             <div data-m-center className="flex max-w-full min-w-0 flex-wrap items-center gap-3">
@@ -62,7 +62,7 @@ export function HomeTop() {
                   }}
                   className="mt-[18px] h-10 rounded-[10px] bg-brand px-5 text-[13.5px] font-medium text-stone-50 hover:bg-brand-hover"
                 >
-                  Show all apartments
+                  Show All Apartments
                 </button>
               </div>
             )}

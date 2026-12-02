@@ -16,7 +16,7 @@ export function PendingClaim() {
   if (!order) {
     return (
       <main data-m-center className="mx-auto w-full max-w-[720px] px-[clamp(16px,4vw,24px)] pt-[clamp(40px,7vw,72px)] pb-[120px]">
-        <h1 className="font-display text-[clamp(26px,4.8vw,46px)] tracking-[-.02em] font-medium">No pending booking</h1>
+        <h1 className="font-display text-[clamp(26px,4.8vw,46px)] tracking-[-.02em] font-medium">No Pending Booking</h1>
         <p className="mt-2.5 text-base text-stone-600">
           Start from an apartment to make a booking. <Link href="/stays">Browse apartments</Link>
         </p>
@@ -43,7 +43,7 @@ export function PendingClaim() {
         <div className="grid size-[52px] place-items-center rounded-full bg-amber-100 text-[22px] text-amber-800" aria-hidden="true">
           ⏳
         </div>
-        <h1 className="font-display mt-5 text-[clamp(26px,4.8vw,46px)] tracking-[-.02em] font-medium">We&apos;ll confirm shortly</h1>
+        <h1 className="font-display mt-5 text-[clamp(26px,4.8vw,46px)] tracking-[-.02em] font-medium">We&apos;ll Confirm Shortly</h1>
         <p className="mt-2.5 text-base leading-[1.6] text-stone-600">
           Thanks {order.name.split(" ")[0]} — your booking is recorded as <strong>pending</strong>. Please call us on{" "}
           <Phones />, or email{" "}
@@ -85,14 +85,14 @@ export function PendingClaim() {
           className="inline-flex h-11 items-center rounded-md border border-brand bg-white px-[18px] text-sm font-medium text-brand hover:bg-brand-tint"
         >
           <span className="sm:hidden">WhatsApp {SITE.host.firstName}</span>
-          <span className="hidden sm:inline">Nudge {SITE.host.firstName} on WhatsApp</span>
+          <span className="hidden sm:inline">Nudge {SITE.host.firstName} On WhatsApp</span>
         </a>
         <Link
           href="/trips"
           className="inline-flex h-11 items-center rounded-md border border-stone-200 bg-white px-[18px] text-sm text-stone-900 hover:bg-stone-100 hover:text-stone-900"
         >
-          <span className="sm:hidden">Your trips</span>
-          <span className="hidden sm:inline">View your trips</span>
+          <span className="sm:hidden">Your Trips</span>
+          <span className="hidden sm:inline">View Your Trips</span>
         </Link>
       </div>
     </main>

@@ -46,22 +46,22 @@ export type Apartment = {
 };
 
 const DESC =
-  "Relax in a beautifully furnished room where every piece is chosen for comfort and style. Soft bedding, elegant furniture, and thoughtful décor create a warm, inviting atmosphere that makes you feel right at home. Modern conveniences like high-speed Wi-Fi, a flat-screen TV and air conditioning ensure a comfortable stay, while large windows fill the apartment with natural light.";
+  "Unwind in a beautifully appointed apartment on Kololo Drive Hill, where every piece is chosen for comfort and quiet luxury. Soft hotel-grade bedding, elegant furniture and rich ivy-and-gold accents create a warm, refined atmosphere. High-speed Wi-Fi, a flat-screen TV and air conditioning keep you comfortable, while large windows fill the space with natural light.";
 
 const AMENITIES = [
-  "Cooker with oven",
+  "Cooker With Oven",
   "Cookware",
-  "Room cooling",
+  "Room Cooling",
   "Cable TV",
-  "Heated water",
-  "Laundry (at a fee)",
+  "Heated Water",
+  "Laundry (At A Fee)",
   "Blender",
-  "Coffee machine",
+  "Coffee Machine",
   "Microwave",
-  "In-room refrigerator",
+  "In-Room Refrigerator",
   "Free WiFi",
-  "Air conditioning",
-  "Secure parking space",
+  "Air Conditioning",
+  "Secure Parking Space",
 ];
 
 const SPECS = { area: "560 ft²", guests: "2 Guests", beds: "1 Bed", baths: "1 Bathroom" };
@@ -74,9 +74,9 @@ const SHARED_PHOTOS: Photo[] = [];
 export const APARTMENTS: Apartment[] = [
   {
     id: "apartment-1",
-    name: "The Linen Space",
-    kind: "Linen Space",
-    blurb: "Warm wood, a deep sofa and a bright open kitchen — an easy, unhurried base for two.",
+    name: "The Ivy Suite",
+    kind: "Ivy Suite",
+    blurb: "Warm wood, a deep sofa and a bright open kitchen — an elegant, unhurried base for two on the hill.",
     loc: SITE_PLACE,
     price: 50,
     sleeps: "Sleeps 2 · 1 bedroom",
@@ -94,9 +94,9 @@ export const APARTMENTS: Apartment[] = [
   },
   {
     id: "apartment-2",
-    name: "The Ember Space",
-    kind: "Ember Space",
-    blurb: "Soft neutrals, brass accents and a cosy reading corner — made for slow mornings.",
+    name: "The Rose Suite",
+    kind: "Rose Suite",
+    blurb: "Soft blush neutrals, gold accents and a cosy reading corner — made for slow Kololo mornings.",
     loc: SITE_PLACE,
     price: 50,
     sleeps: "Sleeps 2 · 1 bedroom",
@@ -138,14 +138,14 @@ export const HOME_PHOTOS: Photo[] = [
   { src: "https://images.pexels.com/photos/6580416/pexels-photo-6580416.jpeg?auto=compress&cs=tinysrgb&w=1600", alt: "Couch and round coffee table" },
 ];
 
-/** Home page tour video. Drop the file at public/videos/selah-tour.mp4. */
+/** Home page tour video. Drop the file at public/videos/ivyrose-tour.mp4. */
 export const TOUR_VIDEO = {
-  src: "/videos/selah-tour.mp4",
+  src: "/videos/ivyrose-tour.mp4",
   poster: "https://images.pexels.com/photos/6782353/pexels-photo-6782353.jpeg?auto=compress&cs=tinysrgb&w=1600",
-  title: `A walk through ${SITE.name}`,
+  title: `A Walk Through ${SITE.wordmark}`,
 };
 
-export const FILTERS = ["All spaces", "Linen Space", "Ember Space"] as const;
+export const FILTERS = ["All Suites", "Ivy Suite", "Rose Suite"] as const;
 
 export const ICONS = {
   area: ["M3.8 3.8h16.4v16.4H3.8z", "m9.6 14.4 4.8-4.8", "M9.6 11.6v2.8h2.8", "M14.4 12.4V9.6h-2.8"],
@@ -203,15 +203,15 @@ export function cardSpecs(a: Apartment): Spec[] {
 export function fullSpecs(a: Apartment): Spec[] {
   const has = (re: RegExp) => a.amenities.some((x) => re.test(x));
   const extras: (Spec & { on: boolean })[] = [
-    { on: has(/wifi/i), label: "Fibre wifi", icon: "wifi" },
-    { on: has(/\bAC\b|air condition/i), label: "Air conditioning", icon: "ac" },
+    { on: has(/wifi/i), label: "Fibre WiFi", icon: "wifi" },
+    { on: has(/\bAC\b|air condition/i), label: "Air Conditioning", icon: "ac" },
     {
       on: has(/parking|bay/i),
-      label: has(/secure|compound/i) ? "Secure parking" : "Parking",
+      label: has(/secure|compound/i) ? "Secure Parking" : "Parking",
       icon: "parking",
     },
-    { on: has(/solar|generator|inverter|backup power/i), label: "Power backup", icon: "solar" },
-    { on: has(/security|gated/i), label: "24-hour security", icon: "security" },
+    { on: has(/solar|generator|inverter|backup power/i), label: "Power Backup", icon: "solar" },
+    { on: has(/security|gated/i), label: "24-Hour Security", icon: "security" },
   ];
   return [
     { label: a.specs.area, icon: "area" as const },
@@ -254,7 +254,7 @@ export const SERVICES: Service[] = [
   {
     cat: "Services",
     title: "Laundry Services",
-    meta: "Washed, dried and folded",
+    meta: "Washed, Dried And Folded",
     body: "Keep your wardrobe fresh without the hassle during your stay. Washed, dried and folded for you.",
     price: "",
     amount: extraFee,
@@ -263,7 +263,7 @@ export const SERVICES: Service[] = [
   {
     cat: "Services",
     title: "Cleaning Services",
-    meta: "Mid-stay clean",
+    meta: "Mid-Stay Clean",
     body: "A fresh, tidy space throughout your stay, so your room is always comfortable and well-maintained.",
     price: "",
     amount: extraFee,
@@ -272,8 +272,8 @@ export const SERVICES: Service[] = [
   {
     cat: "Services",
     title: "Car Wash Service",
-    meta: "Wash and dry",
-    body: `Keep your vehicle spotless while you relax at ${SITE.name}.`,
+    meta: "Wash And Dry",
+    body: `Keep your vehicle spotless while you relax at ${SITE.wordmark}.`,
     price: "",
     amount: extraFee,
     image: "https://images.pexels.com/photos/4870724/pexels-photo-4870724.jpeg?auto=compress&cs=tinysrgb&w=1600",
@@ -281,24 +281,24 @@ export const SERVICES: Service[] = [
   {
     cat: "Neighbourhood",
     title: "Supermarket",
-    meta: "Shopping · short walk",
-    body: "A well-stocked supermarket is a short walk away for essentials, snacks or fresh ingredients.",
+    meta: "Shopping · Short Drive",
+    body: "Well-stocked supermarkets are a short drive away for essentials, snacks or fresh ingredients.",
     price: "Nearby",
     image: "/images/svc-supermarket.jpg",
   },
   {
     cat: "Neighbourhood",
     title: "Easy Access",
-    meta: "Location · major roads nearby",
-    body: `A well-connected neighbourhood, with major roads and transport close by for ${SITE.location.area} and beyond.`,
+    meta: "Location · Central Kampala",
+    body: `Kololo is one of Kampala's best-connected neighbourhoods, with the city centre, embassies and business districts just minutes away.`,
     price: "Nearby",
     image: "/images/svc-access.jpg",
   },
   {
     cat: "Neighbourhood",
     title: "Hangouts",
-    meta: "Proximity · cafés & outdoor spots",
-    body: "Plenty of spots to relax, meet friends or enjoy the neighbourhood, from cosy cafés to lively outdoor spaces.",
+    meta: "Proximity · Cafés & Restaurants",
+    body: "Some of Kampala's best restaurants, cafés and lounges are close by, from quiet brunch spots to lively evenings out.",
     price: "Nearby",
     image: "/images/svc-hangouts.jpg",
   },
@@ -316,10 +316,10 @@ export const NAV_ITEMS = [
 ] as const;
 
 export const PERKS = [
-  { mark: "01", title: "Hotel-grade linens", body: "Percale sheets, six towels per guest, laundered off-site between every stay." },
-  { mark: "02", title: "Stocked kitchen", body: "Local coffee, tea, sugar, oil and breakfast basics waiting when you arrive." },
-  { mark: "03", title: "Self check-in", body: "A gate and door code that is yours alone, active from 2pm on arrival day." },
-  { mark: "04", title: "Host on call", body: "A real person, one text away, from 7am to 10pm every day of your stay." },
+  { mark: "01", title: "Hotel-Grade Linens", body: "Percale sheets, six towels per guest, laundered off-site between every stay." },
+  { mark: "02", title: "Stocked Kitchen", body: "Local coffee, tea, sugar, oil and breakfast basics waiting when you arrive." },
+  { mark: "03", title: "Self Check-In", body: "A gate and door code that is yours alone, active from 2pm on arrival day." },
+  { mark: "04", title: "Host On Call", body: "A real person, one text away, from 7am to 10pm every day of your stay." },
 ];
 
 // Sample review: replace with real guest reviews.
@@ -327,84 +327,84 @@ export const REVIEWS = [
   {
     quote:
       "Spotless, quiet and beautifully kept. We slept better here than at home.",
-    who: "Sample guest · Business traveller",
+    who: "Sample Guest · Business Traveller",
   },
 ];
 
 export const FAQS = [
   {
-    q: "What's the cancellation policy?",
+    q: "What's The Cancellation Policy?",
     a: "Free cancellation up to 7 days before arrival. Within 7 days a 50% charge applies; within 3 days, or a no-show, the full booking is charged. Group bookings of three rooms or more need 30 days' notice, and promotional rates are final.",
   },
   {
-    q: "How do refunds work?",
+    q: "How Do Refunds Work?",
     a: "7+ days before arrival: full refund. 3–7 days: 50% refund. Within 3 days or no-show: non-refundable. Refunds go back to the original payment method within 7–14 business days.",
   },
   {
-    q: "Can I change my dates or leave early?",
+    q: "Can I Change My Dates Or Leave Early?",
     a: "Date changes are welcome, subject to availability — changes within 7 days of arrival count as a cancellation and rebooking. Early departures are charged the full original reservation.",
   },
   {
-    q: "What are the house rules?",
-    a: "We are intentionally quiet and reflective: no parties or loud gatherings, please respect other guests and the environment, and observe check-in/check-out times and any pet or smoking rules.",
+    q: "What Are The House Rules?",
+    a: "Ivyrose is a calm, private residence: no parties or loud gatherings, please respect other guests and the neighbourhood, and observe check-in/check-out times and any pet or smoking rules.",
   },
 ];
 
 export const STATS = [
-  { n: "400", label: "Clients" },
-  { n: "4.0", label: "Years serving" },
-  { n: "1K+", label: "Nights" },
-  { n: "94%", label: "Satisfaction" },
+  { n: String(APARTMENTS.length), label: "Luxury Suites" },
+  { n: "2pm", label: "Self Check-In" },
+  { n: "11am", label: "Easy Check-Out" },
+  { n: "7–10", label: "Host On Call" },
 ];
 
 export const TIMELINE = [
   {
-    year: "2020",
-    title: "Founded",
-    body: "With a vision to be a leading sanctuary for personal transformation, inspiring guests to rise stronger after rest and reflection.",
+    year: "Where",
+    title: "Kololo Drive Hill",
+    body: "Set on one of Kampala's most prestigious hills — leafy, quiet and secure, yet minutes from the city centre.",
   },
   {
     year: "Who",
-    title: "Who we welcome",
-    body: "Personal retreats and spiritual renewal, guests recovering from burnout, writers, creatives and thinkers in need of solitude, and wellness travellers.",
+    title: "Who We Welcome",
+    body: "Business travellers, diplomats, couples and families visiting Kampala who want a private, beautifully kept home rather than a hotel room.",
   },
-  { year: "Why", title: "Life in transition", body: "Anyone navigating grief, career changes, or personal growth journeys." },
+  { year: "Why", title: "Luxury, Made Personal", body: "Hotel-grade comfort with the space, privacy and care of a home — and a host who is always one message away." },
   {
     year: "Décor",
-    title: "Elegance with tranquillity",
-    body: "Every accent is carefully selected to foster a warm, inviting, reflective atmosphere — stylish and calming.",
+    title: "Ivy, Rose And Gold",
+    body: "Deep greens, soft blush tones and warm gold accents, chosen to feel elegant, calm and welcoming.",
   },
 ];
 
 export const CONTACT_CARDS: { label: string; value: string; note: string; email?: string; phones?: boolean }[] = [
   {
-    label: "Direct reservations",
+    label: "Direct Reservations",
     value: SITE.contact.phones.join(" · "),
     phones: true,
     note: `Call to book, WhatsApp ${SITE.contact.whatsapp}, or email us.`,
     email: CONFIG.reservationsEmail,
   },
-  { label: "Email", value: CONFIG.email, note: "For general enquiries and group stays.", email: CONFIG.email },
+  { label: "Email", value: CONFIG.email, note: "For general enquiries and longer stays.", email: CONFIG.email },
   { label: "Address", value: SITE_PLACE, note: `${SITE.name}, ${SITE.location.country}.` },
   {
-    label: "Approximate travel time",
+    label: "Approximate Travel Time",
     value: SITE.location.travel,
-    note: "Close enough to get around, far enough to switch off.",
+    note: "In the heart of the city, high enough to switch off.",
   },
 ];
 
 export const BANK_ROWS = [
   { label: "Bank", value: SITE.payments.bank.name },
-  { label: "Account name", value: SITE.payments.bank.accountName },
-  { label: "Account number", value: SITE.payments.bank.accountNumber },
+  { label: "Account Name", value: SITE.payments.bank.accountName },
+  { label: "Account Number", value: SITE.payments.bank.accountNumber },
   { label: "Branch / SWIFT", value: SITE.payments.bank.branch },
 ];
 
-export type PayMethod = "Mobile Money" | "Bank transfer" | "Card" | "Apple Pay" | "PayPal";
+export type PayMethod = "Mobile Money" | "Bank Transfer" | "Card" | "Apple Pay" | "PayPal";
 
 export const PAY_METHODS: { label: PayMethod; note: string; tag?: string; off?: boolean }[] = [
   { label: "Mobile Money", note: `${SITE.payments.momo.map((m) => `${m.network} ${m.number}`).join(" or ")} — ${SITE.payments.momoName}`, tag: "Recommended" },
-  { label: "Bank transfer", note: "Direct bank transfer — details below" },
+  { label: "Bank Transfer", note: "Direct bank transfer — details below" },
   { label: "Card", note: "DPO Pay (Visa & Mastercard) — coming soon", off: true },
   { label: "Apple Pay", note: "Coming soon", off: true },
   { label: "PayPal", note: "Coming soon", off: true },

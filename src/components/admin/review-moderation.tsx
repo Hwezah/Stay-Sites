@@ -41,7 +41,7 @@ export function ReviewModeration() {
         className="flex flex-wrap items-baseline justify-between gap-4"
       >
         <h2 className="font-display text-[clamp(22px,3.6vw,32px)] font-medium">
-          Guest reviews
+          Guest Reviews
         </h2>
         <div className="text-[12.5px] text-stone-500">
           {pending?.length ?? 0}{" "}

@@ -31,7 +31,7 @@ export default function ContactPage() {
       <section className="bg-brand px-[clamp(20px,5vw,72px)] py-[clamp(48px,8vw,96px)] text-stone-50">
         <div data-m-center>
           <div className="text-[11.5px] font-semibold uppercase tracking-[.2em] text-stone-50/70">Contact</div>
-          <h1 className="font-display mt-4 text-[clamp(52px,7vw,96px)] font-medium leading-[.95]">Let&apos;s talk.</h1>
+          <h1 className="font-display mt-4 text-[clamp(52px,7vw,96px)] font-medium leading-[.95]">Let&apos;s Talk.</h1>
           <p className="mt-5 max-w-[38ch] text-[16px] leading-[1.7] text-stone-50/80">
             Questions about a stay, a group booking or something special? Reach us whichever way suits you.
           </p>
@@ -73,7 +73,7 @@ export default function ContactPage() {
 
       <section className="px-[clamp(20px,5vw,96px)] py-[clamp(48px,8vw,96px)]">
         <div className="mx-auto max-w-[640px]">
-          <h2 data-m-center className="font-display text-[clamp(30px,3.4vw,44px)] font-medium leading-tight">Send us a message</h2>
+          <h2 data-m-center className="font-display text-[clamp(30px,3.4vw,44px)] font-medium leading-tight">Send Us A Message</h2>
           <div className="mt-8">
             <ContactForm />
           </div>

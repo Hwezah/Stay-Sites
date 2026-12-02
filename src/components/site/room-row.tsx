@@ -7,7 +7,7 @@ import { useBooking } from "@/context/booking-context";
 import type { Apartment } from "@/lib/data";
 
 /**
- * Wide listing card: photo on one side, name, stars, a short description, key figures and "View details" on
+ * Wide listing card: photo on one side, name, stars, a short description, key figures and "View Details" on
  * the other. Stacks (photo first) below 760px. Used on the home page and the results page.
  */
 export function RoomRow({ apartment: a, flip = false }: { apartment: Apartment; flip?: boolean }) {
@@ -52,7 +52,7 @@ export function RoomRow({ apartment: a, flip = false }: { apartment: Apartment; 
           href={`/apartments/${a.id}`}
           className="group mt-7 inline-flex items-center gap-2.5 text-[15px] font-medium text-stone-900 hover:text-brand"
         >
-          View details
+          View Details
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="transition-transform group-hover:translate-x-1" aria-hidden="true">
             <path d="M5 12h14" />
             <path d="m13 6 6 6-6 6" />

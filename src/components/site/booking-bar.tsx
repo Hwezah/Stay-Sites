@@ -73,7 +73,7 @@ export function BookingBar({ overlap = false }: { overlap?: boolean }) {
             onClick={book}
             className="flex items-center justify-center bg-brand px-8 text-[15px] font-medium tracking-[.02em] text-stone-50 transition-colors hover:bg-brand-hover"
           >
-            Book a Stay
+            Book A Stay
           </button>
         </div>
 

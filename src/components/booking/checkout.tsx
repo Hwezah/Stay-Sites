@@ -30,7 +30,7 @@ export function Checkout() {
   if (!b.checkIn || !b.checkOut) {
     return (
       <main data-m-center className="mx-auto w-full max-w-[720px] px-[clamp(16px,4vw,24px)] pt-[clamp(40px,7vw,72px)] pb-24">
-        <h1 className="font-display text-[clamp(28px,7.5vw,40px)] tracking-[-.02em] font-medium">Pick your dates first</h1>
+        <h1 className="font-display text-[clamp(28px,7.5vw,40px)] tracking-[-.02em] font-medium">Pick Your Dates First</h1>
         <p className="mt-3 text-base leading-[1.6] text-stone-600">
           Choose check-in and check-out on an apartment, then come back here to confirm and pay.
         </p>
@@ -39,7 +39,7 @@ export function Checkout() {
           data-m-btn
           className="mt-6 inline-flex h-11 items-center rounded-md bg-brand px-5 text-sm font-medium text-stone-50 hover:bg-brand-hover hover:text-stone-50"
         >
-          Choose dates for {b.apartment.name}
+          Choose Dates For {b.apartment.name}
         </Link>
       </main>
     );
@@ -47,7 +47,7 @@ export function Checkout() {
 
   const splitOn = CONFIG.enableSplitPay && b.split;
   const isMomo = b.payMethod === "Mobile Money";
-  const isBank = b.payMethod === "Bank transfer";
+  const isBank = b.payMethod === "Bank Transfer";
   const due = b.money(b.amountDue);
 
   const submit = () => {
@@ -71,7 +71,7 @@ export function Checkout() {
     <main className="mx-auto w-full max-w-[1040px] px-[clamp(16px,4vw,24px)] pt-[clamp(20px,4vw,32px)] pb-24">
       <div data-m-center>
         <BackLink href={detailHref}>Back to {b.apartment.name}</BackLink>
-        <h1 className="font-display mt-3.5 text-[clamp(28px,7.5vw,40px)] tracking-[-.02em] font-medium">Confirm and pay</h1>
+        <h1 className="font-display mt-3.5 text-[clamp(28px,7.5vw,40px)] tracking-[-.02em] font-medium">Confirm And Pay</h1>
       </div>
 
       <ol data-m-center className="mt-[26px] flex flex-wrap items-center gap-x-2.5 gap-y-2">
@@ -324,7 +324,7 @@ export function Checkout() {
             className="flex h-[46px] w-full items-center justify-center gap-[9px] rounded-md border border-brand bg-white text-[14.5px] font-medium text-brand hover:bg-brand-tint"
           >
             <WhatsAppIcon size={18} />
-            Request booking on WhatsApp
+            Request Booking On WhatsApp
           </button>
           <div className="mt-2 text-xs leading-[1.5] text-stone-500">
             Sends your dates, guests and total straight to {SITE.host.firstName} on WhatsApp ({CONFIG.whatsappDisplay}), who confirms and holds the apartment.

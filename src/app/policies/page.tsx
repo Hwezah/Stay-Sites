@@ -25,15 +25,15 @@ export default function PoliciesPage() {
       intro={`We truly value your choice to stay with us at ${SITE.name}. Our policies are designed with care — to ensure that every guest experience remains tranquil, fair, and memorable for all who visit.`}
       jump={SECTIONS}
     >
-      <h2 id="cancellation" className="scroll-mt-28">1. Cancellation &amp; refund policy</h2>
+      <h2 id="cancellation" className="scroll-mt-28">1. Cancellation &amp; Refund Policy</h2>
       <p>
         At {SITE.name}, every reservation is personal. With only a limited number of carefully curated spaces, each
         booking is both a commitment from us and a valued intention from you. While we understand that plans may
         change, our policies are designed to balance flexibility for our guests with the responsibility of keeping our
-        retreat running smoothly.
+        apartments running smoothly.
       </p>
 
-      <h3>Flexible cancellation terms</h3>
+      <h3>Flexible Cancellation Terms</h3>
       <ul>
         <li>
           <strong>Free cancellation:</strong> you may cancel your reservation <strong>up to 7 days before arrival</strong>{" "}
@@ -67,60 +67,60 @@ export default function PoliciesPage() {
         </li>
       </ul>
 
-      <h3>Adjusting your stay</h3>
+      <h3>Adjusting Your Stay</h3>
       <p>
         We are happy to help with <strong>date changes</strong>, subject to availability. Please note that{" "}
         <strong>changes made within 7 days of arrival</strong> are treated as a cancellation and rebooking under the
         same terms above.
       </p>
 
-      <h3>Early departures</h3>
+      <h3>Early Departures</h3>
       <p>
         Should you leave earlier than planned, the <strong>full amount of the original reservation still applies</strong>,
         as your space is reserved exclusively for you.
       </p>
 
-      <h3>Group bookings</h3>
+      <h3>Group Bookings</h3>
       <p>
         For bookings of <strong>three rooms or more</strong>, we kindly request a <strong>30-day notice</strong> for
         cancellations or changes.
       </p>
 
-      <h3>Special rates &amp; offers</h3>
+      <h3>Special Rates &amp; Offers</h3>
       <p>
         Non-refundable and promotional bookings are <strong>final</strong> and <strong>cannot be modified or cancelled</strong>.
       </p>
 
-      <h3>Unforeseen circumstances</h3>
+      <h3>Unforeseen Circumstances</h3>
       <p>
         In the event of unexpected disruptions — such as natural events or travel restrictions — we will do our best to
         offer a <strong>credit or date change for a future stay</strong>.
       </p>
 
-      <h2 id="house-rules" className="scroll-mt-28">2. House rules</h2>
+      <h2 id="house-rules" className="scroll-mt-28">2. House Rules</h2>
       <p>
-        This space is intentionally quiet and reflective. While we welcome all guests, this stay is best suited for
-        those who honor peace, mindfulness, and intentional living.
+        Ivyrose is a calm, private residence on Kololo Drive Hill. We welcome all guests and ask that everyone helps
+        keep it peaceful for neighbours and fellow guests.
       </p>
       <ul>
         <li>No parties or loud gatherings are allowed.</li>
-        <li>Guests are encouraged to enjoy a stay of calm, clarity, and space to be.</li>
-        <li>Please respect other guests and the environment.</li>
+        <li>Quiet hours are from 10:00 pm to 7:00 am.</li>
+        <li>Please respect other guests, the neighbourhood and the property.</li>
         <li>Check-in/check-out times, pet policy, and smoking rules (if applicable) should be observed.</li>
       </ul>
 
-      <h2 id="privacy" className="scroll-mt-28">3. Privacy policy</h2>
+      <h2 id="privacy" className="scroll-mt-28">3. Privacy Policy</h2>
       <p>
         Every reservation at {SITE.name} is personal, and so is the information you share with us. This section
         explains what we collect when you use our website or stay with us, and how we look after it.
       </p>
 
-      <h3>Who we are</h3>
+      <h3>Who We Are</h3>
       <p>
         {SITE.name}, {SITE_PLACE}, {SITE.location.country}.
       </p>
 
-      <h3>What we collect</h3>
+      <h3>What We Collect</h3>
       <ul>
         <li>
           <strong>Account details:</strong> your name and email address, and a password if you sign up with email. If
@@ -135,7 +135,7 @@ export default function PoliciesPage() {
         </li>
       </ul>
 
-      <h3>How we use it</h3>
+      <h3>How We Use It</h3>
       <ul>
         <li>To create your account and let you sign in securely.</li>
         <li>To confirm and manage your bookings and send you your access details for your stay.</li>
@@ -156,7 +156,7 @@ export default function PoliciesPage() {
       </ul>
       <p>We don&apos;t use advertising or tracking cookies.</p>
 
-      <h3>Embedded content and services</h3>
+      <h3>Embedded Content And Services</h3>
       <p>We use a small number of trusted services to run the website, and share only what each one needs:</p>
       <ul>
         <li>
@@ -176,29 +176,29 @@ export default function PoliciesPage() {
         </li>
       </ul>
 
-      <h3>Data retention</h3>
+      <h3>Data Retention</h3>
       <ul>
         <li>Your account is kept for as long as it is open. You can ask us to delete it at any time.</li>
         <li>Booking records are kept for as long as tax and accounting rules require, then deleted.</li>
       </ul>
 
-      <h3>Your rights</h3>
+      <h3>Your Rights</h3>
       <p>
         Under Uganda&apos;s Data Protection and Privacy Act, 2019, you can request a copy of the personal data we hold
         about you, ask us to correct it, or request erasure, excluding records we must keep for administrative or legal
         reasons. Email <a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a> and we&apos;ll respond within 30 days.
       </p>
 
-      <h3>Data security</h3>
+      <h3>Data Security</h3>
       <p>
         Your information travels over encrypted connections, and passwords are stored in hashed form, never in plain
         text. Only the people who manage your bookings can see your booking details.
       </p>
 
-      <h3>Changes to this policy</h3>
+      <h3>Changes To This Policy</h3>
       <p>If we change this policy, we&apos;ll update the date at the top of this page.</p>
 
-      <h2>Contact &amp; assistance</h2>
+      <h2>Contact &amp; Assistance</h2>
       <p>
         Reservations: <a href={`mailto:${CONFIG.reservationsEmail}`}>{CONFIG.reservationsEmail}</a>
         <br />

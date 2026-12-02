@@ -196,7 +196,7 @@ export function AuthDialog({
         onOpenAutoFocus={(e) => mode === "check-email" && e.preventDefault()}>
         <div className="px-[clamp(20px,5vw,28px)] pt-[clamp(22px,5vw,28px)]">
           <div className="flex items-center gap-[9px]">
-            <Image src={SITE.logo} alt="" width={26} height={26} className="size-[26px] object-contain" />
+            <Image src={SITE.logo} alt="" width={73} height={22} className="h-[20px] w-auto object-contain" />
             <span className="font-display text-[19px]">{SITE.wordmark}</span>
           </div>
           <DialogHeader className="mt-5">
@@ -221,7 +221,7 @@ export function AuthDialog({
                 className="flex h-[46px] items-center justify-center gap-2.5 rounded-md border border-stone-200 bg-white text-[14.5px] font-medium text-stone-900 transition-colors hover:bg-stone-50 disabled:opacity-60"
               >
                 {busy === "google" ? <Spinner /> : <GoogleLogo />}
-                Continue with Google
+                Continue With Google
               </button>
               {/* Apple sign-in isn't set up yet; shown so guests know it's on the way. */}
               <button
@@ -231,12 +231,12 @@ export function AuthDialog({
                 className="flex h-[46px] cursor-not-allowed items-center justify-center gap-2.5 rounded-md border border-stone-200 bg-stone-50 text-[14.5px] font-medium text-stone-400"
               >
                 <AppleLogo />
-                Continue with Apple
+                Continue With Apple
                 <span
                   id="apple-soon"
                   className="rounded-full bg-brand-tint px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[.08em] text-brand"
                 >
-                  Coming soon
+                  Coming Soon
                 </span>
               </button>
               <div className="flex items-center gap-3 text-[11.5px] text-stone-400">
@@ -253,7 +253,7 @@ export function AuthDialog({
               onClick={() => switchMode("signin")}
               className="h-[46px] rounded-md bg-brand text-[15px] font-medium text-stone-50 hover:bg-brand-hover"
             >
-              Back to sign in
+              Back To Sign In
             </button>
           ) : (
             <form onSubmit={submit} className="grid gap-3.5" noValidate>

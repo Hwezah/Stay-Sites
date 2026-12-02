@@ -1,4 +1,7 @@
-# Lodge template
+# Ivyrose Luxury Apartments
+
+Booking site for **Ivyrose Luxury Apartments**, Kololo Drive Hill, Kampala. Built from the lodge template;
+temporarily deployed on Netlify (`netlify.toml`).
 
 A booking site template for lodges, guesthouses and serviced apartments. Each client gets their own branch
 off `lodge-template` and their own Vercel project.

@@ -79,7 +79,7 @@ export function RoomReviews({ apartmentId, apartmentName, samples }: { apartment
           onClick={() => setWriting(true)}
           className="mt-6 flex h-12 w-fit items-center justify-center border border-stone-900 px-6 text-[14.5px] font-medium text-stone-900 hover:bg-stone-900 hover:text-stone-50"
         >
-          Write a review
+          Write A Review
         </button>
       )}
     </div>
